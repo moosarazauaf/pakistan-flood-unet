@@ -1,0 +1,27 @@
+{
+ "total": 161510,
+ "water": 60812,
+ "labelled_pixels": 100983314,
+ "share": 0.0016,
+ "by_country": {
+  "Bolivia": 43381,
+  "Ghana": 5834,
+  "India": 26178,
+  "Mekong": 1262,
+  "Nigeria": 22629,
+  "Pakistan": 733,
+  "Paraguay": 52669,
+  "Somalia": 1308,
+  "Spain": 0,
+  "Sri-Lanka": 0,
+  "USA": 7516
+ },
+ "chips_affected": 32,
+ "worst_chip": {
+  "Paraguay_34417": {
+   "labelled_no_radar": 50026,
+   "water": 50026,
+   "radar_missing_share": 1.0
+  }
+ }
+}

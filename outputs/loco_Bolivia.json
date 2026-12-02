@@ -1,0 +1,189 @@
+{
+ "held_out_country": "Bolivia",
+ "n_train": 378,
+ "n_val": 53,
+ "n_test": 15,
+ "epochs": 30,
+ "fixed_vv_minus18": {
+  "iou": 0.3238,
+  "f1": 0.4892,
+  "precision": 0.896,
+  "recall": 0.3365,
+  "accuracy": 0.8876,
+  "iou_95ci": [
+   0.2591,
+   0.3869
+  ],
+  "per_chip_iou": {
+   "Bolivia_103757": 0.4995,
+   "Bolivia_129334": 0.3094,
+   "Bolivia_195474": 0.0017,
+   "Bolivia_23014": 0.3343,
+   "Bolivia_233925": 0.0,
+   "Bolivia_242570": 0.1739,
+   "Bolivia_290290": 0.1259,
+   "Bolivia_294583": 0.6821,
+   "Bolivia_312675": 0.0753,
+   "Bolivia_314919": 0.3521,
+   "Bolivia_360519": 0.0336,
+   "Bolivia_379434": 0.1619,
+   "Bolivia_432776": 0.3367,
+   "Bolivia_60373": 0.4142,
+   "Bolivia_76104": 0.0
+  }
+ },
+ "otsu_per_chip": {
+  "iou": 0.3405,
+  "f1": 0.508,
+  "precision": 0.3654,
+  "recall": 0.8333,
+  "accuracy": 0.7418,
+  "iou_95ci": [
+   0.1431,
+   0.5238
+  ],
+  "per_chip_iou": {
+   "Bolivia_103757": 0.7968,
+   "Bolivia_129334": 0.8177,
+   "Bolivia_195474": 0.0118,
+   "Bolivia_23014": 0.2062,
+   "Bolivia_233925": 0.0,
+   "Bolivia_242570": 0.3087,
+   "Bolivia_290290": 0.2276,
+   "Bolivia_294583": 0.7558,
+   "Bolivia_312675": 0.151,
+   "Bolivia_314919": 0.7163,
+   "Bolivia_360519": 0.0035,
+   "Bolivia_379434": 0.1123,
+   "Bolivia_432776": 0.7071,
+   "Bolivia_60373": 0.2758,
+   "Bolivia_76104": 0.0
+  }
+ },
+ "tuned_vv": {
+  "threshold_db": -16.75,
+  "train_iou": 0.459,
+  "iou": 0.4409,
+  "f1": 0.612,
+  "precision": 0.88,
+  "recall": 0.4692,
+  "accuracy": 0.9048,
+  "iou_95ci": [
+   0.349,
+   0.4982
+  ],
+  "per_chip_iou": {
+   "Bolivia_103757": 0.6345,
+   "Bolivia_129334": 0.4634,
+   "Bolivia_195474": 0.0085,
+   "Bolivia_23014": 0.4566,
+   "Bolivia_233925": 0.0,
+   "Bolivia_242570": 0.2496,
+   "Bolivia_290290": 0.1621,
+   "Bolivia_294583": 0.7273,
+   "Bolivia_312675": 0.1313,
+   "Bolivia_314919": 0.475,
+   "Bolivia_360519": 0.0333,
+   "Bolivia_379434": 0.191,
+   "Bolivia_432776": 0.4614,
+   "Bolivia_60373": 0.534,
+   "Bolivia_76104": 0.0074
+  }
+ },
+ "tuned_vh": {
+  "threshold_db": -23.25,
+  "train_iou": 0.5029,
+  "iou": 0.5631,
+  "f1": 0.7205,
+  "precision": 0.8623,
+  "recall": 0.6187,
+  "accuracy": 0.9232,
+  "iou_95ci": [
+   0.4039,
+   0.656
+  ],
+  "per_chip_iou": {
+   "Bolivia_103757": 0.6548,
+   "Bolivia_129334": 0.7343,
+   "Bolivia_195474": 0.0103,
+   "Bolivia_23014": 0.5943,
+   "Bolivia_233925": 0.0,
+   "Bolivia_242570": 0.318,
+   "Bolivia_290290": 0.4109,
+   "Bolivia_294583": 0.5463,
+   "Bolivia_312675": 0.2168,
+   "Bolivia_314919": 0.5884,
+   "Bolivia_360519": 0.0492,
+   "Bolivia_379434": 0.1378,
+   "Bolivia_432776": 0.4991,
+   "Bolivia_60373": 0.436,
+   "Bolivia_76104": 0.0
+  }
+ },
+ "unet": [
+  {
+   "seed": 0,
+   "val_iou": 0.4622,
+   "iou": 0.6418,
+   "f1": 0.7818,
+   "precision": 0.8716,
+   "recall": 0.7088,
+   "accuracy": 0.9367,
+   "iou_95ci": [
+    0.4137,
+    0.7692
+   ],
+   "minus_otsu": {
+    "ci95": [
+     0.1243,
+     0.4527
+    ],
+    "p_a_not_better": 0.0
+   },
+   "minus_fixed": {
+    "ci95": [
+     0.1295,
+     0.449
+    ],
+    "p_a_not_better": 0.0
+   },
+   "minus_tuned_vv": {
+    "ci95": [
+     0.0509,
+     0.3136
+    ],
+    "p_a_not_better": 0.0015
+   },
+   "minus_tuned_vh": {
+    "ci95": [
+     -0.0033,
+     0.1245
+    ],
+    "p_a_not_better": 0.0295
+   },
+   "per_chip_iou": {
+    "Bolivia_103757": 0.8308,
+    "Bolivia_129334": 0.8648,
+    "Bolivia_195474": 0.0167,
+    "Bolivia_23014": 0.7409,
+    "Bolivia_233925": 0.0,
+    "Bolivia_242570": 0.0452,
+    "Bolivia_290290": 0.295,
+    "Bolivia_294583": 0.7228,
+    "Bolivia_312675": 0.1007,
+    "Bolivia_314919": 0.606,
+    "Bolivia_360519": 0.0436,
+    "Bolivia_379434": 0.2513,
+    "Bolivia_432776": 0.5697,
+    "Bolivia_60373": 0.7012,
+    "Bolivia_76104": 0.0
+   },
+   "minutes": 12.3
+  }
+ ],
+ "unet_mean_iou": 0.6418,
+ "unet_iou_range": [
+  0.6418,
+  0.6418
+ ]
+}

@@ -1,0 +1,12 @@
+.venv/
+data/
+__pycache__/
+# leave-one-country-out checkpoints and predictions are reproducible and not needed
+outputs/loco_*.pt
+outputs/loco_*.npz
+outputs/loco_*.npy
+outputs/old_run/
+outputs/*_log.txt
+# 31 MB each, reproducible with 01
+outputs/main_unet_seed*.pt
+outputs/*_log*.txt

@@ -1,0 +1,39 @@
+{
+ "fixed_vv_minus18": {
+  "all_28": 0.2093,
+  "without_849790": 0.2849,
+  "recall_849790": 0.0511
+ },
+ "otsu_per_chip": {
+  "all_28": 0.1128,
+  "without_849790": 0.0913,
+  "recall_849790": 0.3824
+ },
+ "tuned_vv": {
+  "all_28": 0.2398,
+  "without_849790": 0.2907,
+  "recall_849790": 0.0968
+ },
+ "tuned_vh": {
+  "all_28": 0.1951,
+  "without_849790": 0.1953,
+  "recall_849790": 0.1985
+ },
+ "unet_seed0": {
+  "all_28": 0.3089,
+  "without_849790": 0.3202,
+  "recall_849790": 0.2741
+ },
+ "unet_seed1": {
+  "all_28": 0.3054,
+  "without_849790": 0.3267,
+  "recall_849790": 0.2393
+ },
+ "unet_seed2": {
+  "all_28": 0.3268,
+  "without_849790": 0.3987,
+  "recall_849790": 0.1508
+ },
+ "share_of_labelled_water_in_849790": 0.426,
+ "chips_without_water": 7
+}
